@@ -14,4 +14,4 @@ This dashboard provides insights into sales performance, customer segmentation, 
 - [View PDF](Sales_Dashboard.pdf)
 
 ## 🌐 Interactive Version
-[View Online]([https://app.powerbi.com/view?r=TU-LINK](https://app.powerbi.com/view?r=eyJrIjoiMTUyZjZmNzctNTcxMS00ZTI4LWFlZmEtNjkyYzQwMTI2MDNiIiwidCI6Ijk5YzY3NGNhLWMwYzctNDkwYS1hZThmLTE2MTcyNjM2ZjMxYiIsImMiOjR9))
+[View Online]([https://app.powerbi.com/view?r=TU-LINK](https://app.powerbi.com/view?r=eyJrIjoiMTUyZjZmNzctNTcxMS00ZTI4LWFlZmEtNjkyYzQwMTI2MDNiIiwidCI6Ijk5YzY3NGNhLWMwYzctNDkwYS1hZThmLTE2MTcyNjM2ZjMxYiIsImMiOjR9)
